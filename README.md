@@ -13,6 +13,7 @@
                      **, Assistant AI Reader**
                     **, On Edge (Unity driving game)**
   **, Automated Guest Submission**
+  **, MCP-USES GEMINI(STATS-MODELS) TO ANALYZE SQL DATABASE WITH NATURAL LANGUAGE**
 - ⚡ Fun fact **i hate coffee**
 
 <h3 align="left">Connect with me:</h3>
